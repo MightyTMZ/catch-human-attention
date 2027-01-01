@@ -50,3 +50,7 @@ See [SKILL.md](catch-human-attention/SKILL.md) for all three commands and how th
 ## License
 
 [MIT](LICENSE)
+
+## Community Integrations
+
+Innernet - https://innernet.live/skills/mightytmz-catch-human-attention
