@@ -8,6 +8,8 @@ on run argv
         "Model: " & modelName & linefeed & ¬
         "Topic: " & sessionTopic & linefeed & ¬
         "Session ID: " & sessionLabel
-    display alert "Session Done" message details
+    tell application "System Events"
+        display alert "Session Done" message details
+    end tell
 end run
 APPLESCRIPT
